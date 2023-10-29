@@ -17,3 +17,13 @@ git clone https://github.com/karlkrissian/qimview.git
 cd qimview
 pip install -e .
 ```
+
+## Additional (optional) installations:
+### TurboJPEG library
+
+The Python module pyTurboJPEG can be used to read jpeg files with good performances, it requires to install separately the TurboJPEG library.
+
+### VLC
+
+For viewing video (experimental feature), it is possible to use python vlc binding, but it requires a separate installation of VLC.
+
