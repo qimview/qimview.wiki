@@ -25,10 +25,10 @@ It also features:
 | Key | Action|
 | --- | --- |
 | F11 | toggle **fullscreen** |
-| b   | display upper left area |
-| f   | display full image |
-| a   | toggle antialiasing (QTImageViewer, default: on) |
-| h   | toggle histogram |
-| o   | toggle overlay |
-| d   | toggle image differences |
+| b   | display **upper left** area |
+| f   | display **full** image |
+| a   | toggle **antialiasing** (QTImageViewer, default: on) |
+| h   | toggle **histogram** |
+| o   | toggle **overlay** |
+| d   | toggle **image differences** |
 
