@@ -13,6 +13,13 @@ It also features:
 
 Since we are interested in comparing images at pixel level, the viewer uses nearest neighbor interpolation, so pixels are displayed as constant rectangles.
 
+The class **ImageViewer** is a base class for the following end-user classes:
+* [[QTImageViewer]](https://karlkrissian.github.io/qimview/image_viewers/qt_image_viewer.html)
+* [[GLImageViewer]](https://karlkrissian.github.io/qimview/image_viewers/gl_image_viewer.html)
+* [[GLImageViewerShaders]](https://karlkrissian.github.io/qimview/image_viewers/gl_image_viewer_shaders.html)
+
+The QT class is a pure Qt implementation, whereas the GL classes inherit from QtOpenGLWidget to implement a display based on OpenGL which is able to apply most of the image filters in the case of the GLImageViewerShaders version.
+
 # **imview** 
 
 You can use the command line program **imview** to display a single image, like
