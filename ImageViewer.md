@@ -13,9 +13,14 @@ It also features:
 
 Since we are interested in comparing images at pixel level, the viewer uses nearest neighbor interpolation, so pixels are displayed as constant rectangles.
 
-# Simple program
+# **imview** command line program
 
 You can use the program **imview** to display a single image, like
+It runs by default with the QTImageViewer, but can also run with the GLImageViewer (-gl option).
+It has also the recording and playback feature for tests, using
+* `-r file.json` to save all events in a json file and the hash of the output final image.
+* '-p file.json' to play back the events from the json file and check that the final hash is the same (supposedly with the same input image).
+
 
 `imview image.jpg`
 
