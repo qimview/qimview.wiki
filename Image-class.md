@@ -1,9 +1,11 @@
 The Image class used by the viewer is 
-[ViewerImage](https://karlkrissian.github.io/qimview/utils/viewer_image.html)
+[ViewerImage](https://karlkrissian.github.io/qimview/utils/viewer_image.html#qimview.utils.viewer_image.ViewerImage)
 It can deal with 2D images of RGB or Bayer types, with different pixel types
 
-# Image format
-The class _**ImageFormat**_ inherits from _**IntEnum**_ and accepts the following values:
+## Image format
+
+The class [ImageFormat](https://karlkrissian.github.io/qimview/utils/viewer_image.html#qimview.utils.viewer_image.ImageFormat)
+ inherits from _**IntEnum**_ and accepts the following values:
 * CH_RGB  = 1
 * CH_BGR  = 2
 * CH_Y    = 3
