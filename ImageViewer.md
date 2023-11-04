@@ -1,3 +1,5 @@
+# Description
+
 ImageViewer class is a base Python class for image visualization
 
 Events can be caught by the ImageViewer or by the MultiView class.
@@ -10,6 +12,11 @@ It also features:
 * filters
 
 Since we are interested in comparing images at pixel level, the viewer uses nearest neighbor interpolation, so pixels are displayed as constant rectangles.
+
+# Simple program
+
+You can use the program **imview** to display a single image, like
+`imview image.jpg`
 
 # ImageViewer events
 
