@@ -16,6 +16,7 @@ Since we are interested in comparing images at pixel level, the viewer uses near
 # Simple program
 
 You can use the program **imview** to display a single image, like
+
 `imview image.jpg`
 
 # ImageViewer events
