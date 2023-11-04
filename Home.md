@@ -11,7 +11,3 @@ The viewer offer several filters, which can be controlled from the GUI with a sl
 * G/B (white balance control)
 
 To compare and display a set of images, the class _MultiView_ combines several instances of _ImageViewer_ with the ability to select which ones are displayed, to switch rapidly between images, to display a difference image or an overlay with a slider between two images.
-
-[[Installation]]
-
-[[Keyboard and mouse events]]
