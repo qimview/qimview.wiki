@@ -1,0 +1,1 @@
+Reading images is done throught the class ImageReader, which associate extensions to functions that can read these extensions and convert the images to the ViewerImage format. 
