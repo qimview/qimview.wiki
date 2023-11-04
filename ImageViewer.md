@@ -9,6 +9,8 @@ It also features:
 * fullscreen display
 * filters
 
+Since we are interested in comparing images at pixel level, the viewer uses nearest neighbor interpolation, so pixels are displayed as constant rectangles.
+
 # ImageViewer events
 
 ## Mouse events
