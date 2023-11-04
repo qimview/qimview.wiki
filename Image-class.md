@@ -1,4 +1,5 @@
-The Image class used by the viewer is named _**ViewerImage**_
+The Image class used by the viewer is 
+[ViewerImage](https://karlkrissian.github.io/qimview/utils/viewer_image.html)
 It can deal with 2D images of RGB or Bayer types, with different pixel types
 
 # Image format
