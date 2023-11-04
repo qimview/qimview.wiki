@@ -2,7 +2,11 @@ Reading images is done throught the class ImageReader, which associate extension
 Each reader is treated as a plugin.
 
 # jpeg plugin
-jpeg images, with extensions .jpg or .jpeg (case does not matter), are read by the function read_jpg that tries the following libraries:
+## Extensions
+This plugin is used for **_jpg_** or **_jpeg_** extensions (case does not matter)
+
+## Description
+jpeg images, , are read by the function read_jpg that tries the following libraries:
 1. TurboJpeg
 2. SimpleJpg
 3. OpenCV, which is the slowest
@@ -10,6 +14,9 @@ jpeg images, with extensions .jpg or .jpeg (case does not matter), are read by t
 TurboJpeg and SimpleJpg have similar performances, it can depend on the OS/platform.
 
 # OpenCV plugin
+## Extensions
+Currently setup for the following extensions
+**_bmp dib jpeg jpg jpe jp2 png webp pbm ppm pxm  pnm pfm sr ras tiff tif exr hdr pic_**
 
 # libRaw plugin
 
