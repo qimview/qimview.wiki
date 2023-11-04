@@ -1,0 +1,1 @@
+ImageViewer class is a base Python class for image visualization
