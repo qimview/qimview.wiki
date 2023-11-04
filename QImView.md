@@ -1,6 +1,4 @@
-Welcome to the qimview wiki!
-
-qimview is a Python Qt-based library that contains several classes to display images.
+QimView is a Python Qt-based library that contains several classes to display images.
 The _ImageViewer_ class is a base class for several flavors of image viewer: 
 * full Qt-based: QtImageViewer
 * Qt and OpenGL based: GLImageViewer and GLImageViewerShaders which both inherit from a base class GLImageViewerBase
