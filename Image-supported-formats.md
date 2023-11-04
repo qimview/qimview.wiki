@@ -12,3 +12,5 @@ TurboJpeg and SimpleJpg have similar performances, it can depend on the OS/platf
 # OpenCV plugin
 
 # libRaw plugin
+
+# User custom plugin
