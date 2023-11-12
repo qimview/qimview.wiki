@@ -1,3 +1,3 @@
 Generated code documentation is available at
 
-https://karlkrissian.github.io/qimview/
+https://qimview.github.io/qimview/
